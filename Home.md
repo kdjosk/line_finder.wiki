@@ -1,3 +1,5 @@
 Welcome to the line_finder wiki!
 The software is just my first homework that I was given by my older colleagues from the KNR student assosiation. I'm currently not maintaining it anymore, as I'm working on a top priority project with our team. The package was being done with intent of visualising the process of lane detection, so I'm including some screenshots
-![im1](https://imgur.com/WtHLpOs)
+
+![im1](https://user-images.githubusercontent.com/17860903/55499109-79efc680-5645-11e9-8a95-dc95c0bc7d1f.png)
+
